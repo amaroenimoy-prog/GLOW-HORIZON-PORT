@@ -23,5 +23,5 @@ jobs:
         working-directory: src-build
       - uses: actions/upload-artifact@v7
         with:
-          path: src-build/build/libs/glow-horizon-1.1.0.jar
+          path: src-build/build/libs/glow-horizon-1.0.0.jar
           archive: false
